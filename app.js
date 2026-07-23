@@ -52,33 +52,33 @@ document.addEventListener('DOMContentLoaded', () => {
   // Interactive handling for grid items
   const gridItems = document.querySelectorAll('.grid-item');
   gridItems.forEach(item => {
-    item.addEventListener('click', () => {
+    item.addEventListener('click', (e) => {
       const label = item.querySelector('h2').innerText;
       console.log(`Navigation triggered: /${label.toLowerCase()}`);
 
-      // Add a "flash" effect like before
+      // Add visual flash effect
       item.style.backgroundColor = 'rgba(191, 164, 138, 0.15)';
       setTimeout(() => {
         item.style.backgroundColor = '';
-        
-        // Handle Gallery Navigation
-        if (label.toLowerCase() === 'gallery') {
-          const galleryScreen = document.getElementById('gallery-screen');
-          mainGrid.classList.add('hidden');
-          setTimeout(() => {
-            mainGrid.style.display = 'none';
-            galleryScreen.classList.remove('hidden');
-          }, 1000);
-        } else if (label.toLowerCase() === 'design') {
-          window.location.href = 'viewer.html';
-        } else if (label.toLowerCase() === 'sdk') {
-          window.open('https://github.com/anshuliyer/EuclidCamSDK', '_blank');
-        } else if (label.toLowerCase() === 'source code') {
-          window.open('https://github.com/anshuliyer/EuclidCam', '_blank');
-        } else if (label.toLowerCase() === 'licenses') {
-          window.open('LICENSE', '_blank');
-        }
       }, 200);
+
+      // Handle Navigation synchronously to prevent popup blockers
+      if (label.toLowerCase() === 'gallery') {
+        const galleryScreen = document.getElementById('gallery-screen');
+        mainGrid.classList.add('hidden');
+        setTimeout(() => {
+          mainGrid.style.display = 'none';
+          galleryScreen.classList.remove('hidden');
+        }, 600);
+      } else if (label.toLowerCase() === 'design') {
+        window.location.href = 'viewer.html';
+      } else if (label.toLowerCase() === 'sdk') {
+        window.open('https://github.com/anshuliyer/EuclidCamSDK', '_blank');
+      } else if (label.toLowerCase() === 'source code') {
+        window.open('https://github.com/anshuliyer/EuclidCam', '_blank');
+      } else if (label.toLowerCase() === 'licenses') {
+        window.open('LICENSE.txt', '_blank');
+      }
     });
   });
 
