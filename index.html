@@ -197,6 +197,38 @@
     <img src="" id="modal-image" class="modal-content">
   </div>
 
+  <!-- Interactive License Modal Overlay -->
+  <div id="license-modal" class="license-modal hidden">
+    <div class="license-modal-box">
+      <div class="license-modal-header">
+        <h2>License Overview</h2>
+        <div class="license-modal-close" id="license-modal-close">×</div>
+      </div>
+      <div class="license-modal-body">
+        <div class="license-badge-row">
+          <span class="lic-badge">GNU AGPLv3</span>
+          <span class="lic-badge">CERN-OHL-S v2</span>
+          <span class="lic-badge">OPEN SOURCE / RECIPROCAL</span>
+        </div>
+
+        <div class="license-detail-block">
+          <h3>Software & Firmware</h3>
+          <p>Licensed under the <strong>GNU Affero General Public License v3.0 (AGPLv3)</strong>. Anyone modifying, distributing, or offering this software over a network must provide complete corresponding source code under the same terms.</p>
+        </div>
+
+        <div class="license-detail-block">
+          <h3>Hardware & Enclosures</h3>
+          <p>3D designs, CAD files, and chassis models are licensed under the <strong>CERN Open Hardware Licence Strongly Reciprocal (CERN-OHL-S v2)</strong>.</p>
+        </div>
+
+        <div class="license-modal-actions">
+          <a href="https://github.com/anshuliyer/EuclidCam/blob/main/LICENSE" target="_blank" class="lic-btn-primary">View Full Legal Text on GitHub ↗</a>
+          <a href="LICENSE.txt" target="_blank" class="lic-btn-secondary">Raw LICENSE.txt ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <svg style="display:none;">
     <filter id="chalk-filter">
       <feTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="3" result="noise" />
@@ -204,7 +236,7 @@
     </filter>
   </svg>
 
-  <script src="app.js?v=2.0"></script>
+  <script src="app.js?v=3.0"></script>
 </body>
 
 </html>

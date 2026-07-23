@@ -77,10 +77,27 @@ document.addEventListener('DOMContentLoaded', () => {
       } else if (label.toLowerCase() === 'source code') {
         window.open('https://github.com/anshuliyer/EuclidCam', '_blank');
       } else if (label.toLowerCase() === 'licenses') {
-        window.open('LICENSE.txt', '_blank');
+        const licenseModal = document.getElementById('license-modal');
+        if (licenseModal) licenseModal.classList.remove('hidden');
       }
     });
   });
+
+  // License Modal Close Logic
+  const licenseModal = document.getElementById('license-modal');
+  const licenseModalClose = document.getElementById('license-modal-close');
+  if (licenseModalClose && licenseModal) {
+    licenseModalClose.addEventListener('click', () => {
+      licenseModal.classList.add('hidden');
+    });
+    licenseModal.addEventListener('click', (e) => {
+      if (e.target === licenseModal) {
+        licenseModal.classList.add('hidden');
+      }
+    });
+  }
+
+  // Gallery Back Button Logic
 
   // Gallery Back Button Logic
   const galleryBack = document.getElementById('gallery-back');
