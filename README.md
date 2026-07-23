@@ -8,3 +8,7 @@ Local preview (no Flask):
 ```bash
 cd Webapp && python3 -m http.server 8080
 ```
+
+## License
+
+This project is licensed under the **GNU Affero General Public License v3.0 (AGPLv3)** — see the [LICENSE](LICENSE) file for details.
