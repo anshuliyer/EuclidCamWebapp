@@ -76,7 +76,7 @@ document.addEventListener('DOMContentLoaded', () => {
         } else if (label.toLowerCase() === 'source code') {
           window.open('https://github.com/anshuliyer/EuclidCam', '_blank');
         } else if (label.toLowerCase() === 'licenses') {
-          window.open('https://github.com/anshuliyer/EuclidCam/blob/main/LICENSE', '_blank');
+          window.open('LICENSE', '_blank');
         }
       }, 200);
     });
